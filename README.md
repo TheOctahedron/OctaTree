@@ -119,3 +119,8 @@ OctaTree/
 ├── pyproject.toml                 ← Project metadata and dependencies
 └── README.md                      ← Project overview and documentation
 ```
+
+
+
+
+Copyright © 2026 [TheOctahedron](https://github.com/TheOctahedron)
