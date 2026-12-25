@@ -66,28 +66,32 @@ Disabled.
 
 
 OctaTree/
-├── .gitignore
-├── assets/
-│   ├── pictures/
-│   ├── README.md
-│   └── screenshots/
-├── LICENSE
-├── octatree/
-│   ├── __init__.py
-│   ├── core/
-│   │   ├── __init__.py
-│   │   ├── generate_tree.py
-│   │   ├── README.md
-│   │   └── validate_path.py
-│   ├── data/
-│   │   ├── __init__.py
-│   │   ├── config.json
-│   │   ├── config_manager.py
-│   │   ├── configure_tree.py
-│   │   └── README.md
-│   └── main.py
-├── pyproject.toml
-└── README.md
+├── .gitignore                     
+├── assets/                       
+│   ├── pictures/          
+│   ├── README.md          
+│   └── screenshots/           
+├── LICENSE        
+├── pyproject.toml            
+├── README.md                
+├── src/                        
+│   └── octatree/                
+│       ├── __init__.py           
+│       ├── core/                 
+│       │   ├── __init__.py        
+│       │   ├── generate_tree.py   
+│       │   ├── README.md       
+│       │   └── validate_path.py  
+│       ├── data/                
+│       │   ├── __init__.py      
+│       │   ├── config.json       
+│       │   ├── config_manager.py 
+│       │   ├── configure_tree.py 
+│       │   └── README.md         
+│       └── main.py               
+└── tests/                        
+    ├── test_generate_tree.py    
+    └── test_validate_path.py     
 ```
 
 
