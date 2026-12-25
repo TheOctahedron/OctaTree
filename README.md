@@ -102,22 +102,26 @@ OctaTree/
 │   ├── README.md                  ← Documentation for assets
 │   └── screenshots/               ← Directory for storing screenshots
 ├── LICENSE                        ← Project license
-├── octatree/                      ← Main directory
-│   ├── __init__.py                ← Main package initialization
-│   ├── core/                      ← Project logic
-│   │   ├── __init__.py            ← Core package initialization
-│   │   ├── generate_tree.py       ← Recursive tree generator (branch-based)
-│   │   ├── README.md              ← Documentation for core
-│   │   └── validate_path.py       ← Path validator (error handling)
-│   ├── data/                      ← Configuration and data
-│   │   ├── __init__.py            ← Data package initialization
-│   │   ├── config.json            ← Config Manager (handles loading and saving of configs)
-│   │   ├── config_manager.py      ← Project configuration
-│   │   ├── configure_tree.py      ← Handles configuration selection
-│   │   └── README.md              ← Documentation and data
-│   └── main.py                    ← Application entry point
 ├── pyproject.toml                 ← Project metadata and dependencies
-└── README.md                      ← Project overview and documentation
+├── README.md                      ← Project overview and documentation
+├── src/                           ← Src layout
+│   └── octatree/                  ← Main directory
+│       ├── __init__.py            ← Main package initialization
+│       ├── core/                  ← Project logic
+│       │   ├── __init__.py        ← Core package initialization
+│       │   ├── generate_tree.py   ← Recursive tree generator (branch-based)
+│       │   ├── README.md          ← Documentation for core
+│       │   └── validate_path.py   ← Path validator (error handling)
+│       ├── data/                  ← Configuration and data
+│       │   ├── __init__.py        ← Data package initialization
+│       │   ├── config.json        ← Config Manager (handles loading and saving of configs)
+│       │   ├── config_manager.py  ← Project configuration
+│       │   ├── configure_tree.py  ← Handles configuration selection
+│       │   └── README.md          ← Documentation and data
+│       └── main.py                ← Application entry point
+└── tests/                         ← Tests directory
+    ├── test_generate_tree.py      ← Tests for generate_tree
+    └── test_validate_path.py      ← Tests for validate_path
 ```
 
 
